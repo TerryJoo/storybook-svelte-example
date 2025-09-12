@@ -1,6 +1,5 @@
 <script module>
   import { defineMeta } from '@storybook/addon-svelte-csf';
-  import { fn } from 'storybook/test';
   import Button from './Button.svelte';
 
   const { Story } = defineMeta({
@@ -32,41 +31,65 @@
       },
     },
     args: {
-      onclick: fn(),
+      onclick: () => {},
     }
   });
 </script>
 
 <!-- Primary Button -->
-<Story name="Primary" args={{ variant: 'primary', children: 'Primary Button' }} />
+<Story name="Primary">
+  <Button variant="primary">Primary Button</Button>
+</Story>
 
 <!-- Secondary Button -->
-<Story name="Secondary" args={{ variant: 'secondary', children: 'Secondary Button' }} />
+<Story name="Secondary">
+  <Button variant="secondary">Secondary Button</Button>
+</Story>
 
 <!-- Outline Button -->
-<Story name="Outline" args={{ variant: 'outline', children: 'Outline Button' }} />
+<Story name="Outline">
+  <Button variant="outline">Outline Button</Button>
+</Story>
 
 <!-- Ghost Button -->
-<Story name="Ghost" args={{ variant: 'ghost', children: 'Ghost Button' }} />
+<Story name="Ghost">
+  <Button variant="ghost">Ghost Button</Button>
+</Story>
 
 <!-- Destructive Button -->
-<Story name="Destructive" args={{ variant: 'destructive', children: 'Destructive Button' }} />
+<Story name="Destructive">
+  <Button variant="destructive">Destructive Button</Button>
+</Story>
 
 <!-- Sizes -->
-<Story name="Small" args={{ size: 'sm', children: 'Small Button' }} />
+<Story name="Small">
+  <Button size="sm">Small Button</Button>
+</Story>
 
-<Story name="Medium" args={{ size: 'md', children: 'Medium Button' }} />
+<Story name="Medium">
+  <Button size="md">Medium Button</Button>
+</Story>
 
-<Story name="Large" args={{ size: 'lg', children: 'Large Button' }} />
+<Story name="Large">
+  <Button size="lg">Large Button</Button>
+</Story>
 
-<Story name="Extra Large" args={{ size: 'xl', children: 'Extra Large Button' }} />
+<Story name="Extra Large">
+  <Button size="xl">Extra Large Button</Button>
+</Story>
 
 <!-- States -->
-<Story name="Disabled" args={{ disabled: true, children: 'Disabled Button' }} />
+<Story name="Disabled">
+  <Button disabled>Disabled Button</Button>
+</Story>
 
-<Story name="Loading" args={{ loading: true, children: 'Loading Button' }} />
+<Story name="Loading">
+  <Button loading>Loading Button</Button>
+</Story>
 
-<Story name="Full Width" args={{ fullWidth: true, children: 'Full Width Button' }} />
+<Story name="Full Width">
+  <Button fullWidth>Full Width Button</Button>
+</Story>
 
 <!-- All Variants -->
 <Story name="All Variants">

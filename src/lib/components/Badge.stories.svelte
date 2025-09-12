@@ -22,27 +22,47 @@
 </script>
 
 <!-- Default Badge -->
-<Story name="Default" args={{ children: 'Default' }} />
+<Story name="Default">
+  <Badge>Default</Badge>
+</Story>
 
 <!-- Variants -->
-<Story name="Primary" args={{ variant: 'default', children: 'Primary' }} />
+<Story name="Primary">
+  <Badge variant="default">Primary</Badge>
+</Story>
 
-<Story name="Secondary" args={{ variant: 'secondary', children: 'Secondary' }} />
+<Story name="Secondary">
+  <Badge variant="secondary">Secondary</Badge>
+</Story>
 
-<Story name="Success" args={{ variant: 'success', children: 'Success' }} />
+<Story name="Success">
+  <Badge variant="success">Success</Badge>
+</Story>
 
-<Story name="Warning" args={{ variant: 'warning', children: 'Warning' }} />
+<Story name="Warning">
+  <Badge variant="warning">Warning</Badge>
+</Story>
 
-<Story name="Error" args={{ variant: 'error', children: 'Error' }} />
+<Story name="Error">
+  <Badge variant="error">Error</Badge>
+</Story>
 
-<Story name="Outline" args={{ variant: 'outline', children: 'Outline' }} />
+<Story name="Outline">
+  <Badge variant="outline">Outline</Badge>
+</Story>
 
 <!-- Sizes -->
-<Story name="Small" args={{ size: 'sm', children: 'Small' }} />
+<Story name="Small">
+  <Badge size="sm">Small</Badge>
+</Story>
 
-<Story name="Medium" args={{ size: 'md', children: 'Medium' }} />
+<Story name="Medium">
+  <Badge size="md">Medium</Badge>
+</Story>
 
-<Story name="Large" args={{ size: 'lg', children: 'Large' }} />
+<Story name="Large">
+  <Badge size="lg">Large</Badge>
+</Story>
 
 <!-- With Numbers -->
 <Story name="With Numbers">
