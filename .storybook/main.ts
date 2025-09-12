@@ -17,7 +17,12 @@ const config: StorybookConfig = {
 		// Tailwind CSS 설정을 스토리북에서도 사용할 수 있도록 설정
 		if (config.css) {
 			config.css.postcss = {
-				plugins: [require('tailwindcss'), require('autoprefixer')]
+				plugins: [
+					require('tailwindcss')({
+						config: './.storybook/tailwind.config.js'
+					}),
+					require('autoprefixer')
+				]
 			};
 		}
 		return config;
