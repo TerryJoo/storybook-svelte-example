@@ -1,3 +1,90 @@
-@import 'tailwindcss';
-@plugin '@tailwindcss/forms';
-@plugin '@tailwindcss/typography';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS 변수 정의 */
+:root {
+  /* Light mode colors */
+  --color-background-primary: #ffffff;
+  --color-background-secondary: #f8fafc;
+  --color-background-tertiary: #f1f5f9;
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-tertiary: #64748b;
+  --color-text-inverse: #ffffff;
+  --color-text-disabled: #94a3b8;
+}
+
+.dark {
+  /* Dark mode colors */
+  --color-background-primary: #0f172a;
+  --color-background-secondary: #1e293b;
+  --color-background-tertiary: #334155;
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #cbd5e1;
+  --color-text-tertiary: #94a3b8;
+  --color-text-inverse: #0f172a;
+  --color-text-disabled: #64748b;
+}
+
+/* Base styles */
+body {
+  background-color: var(--color-background-primary);
+  color: var(--color-text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode overrides for Tailwind classes */
+.dark .bg-white {
+  background-color: var(--color-background-primary);
+}
+
+.dark .bg-neutral-50 {
+  background-color: var(--color-background-secondary);
+}
+
+.dark .bg-neutral-100 {
+  background-color: var(--color-background-tertiary);
+}
+
+.dark .text-neutral-900 {
+  color: var(--color-text-primary);
+}
+
+.dark .text-neutral-700 {
+  color: var(--color-text-secondary);
+}
+
+.dark .text-neutral-600 {
+  color: var(--color-text-tertiary);
+}
+
+.dark .border-neutral-200 {
+  border-color: #334155;
+}
+
+.dark .border-neutral-300 {
+  border-color: #475569;
+}
+
+/* 추가 다크 모드 스타일 */
+.dark .shadow-sm {
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+}
+
+.dark .shadow-md {
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+}
+
+.dark .shadow-lg {
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+}
+
+/* 포커스 링 색상 */
+.dark .focus\:ring-primary-500:focus {
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+}
+
+.dark .focus\:ring-offset-2:focus {
+  --tw-ring-offset-color: rgb(15 23 42);
+}

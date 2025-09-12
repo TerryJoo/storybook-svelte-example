@@ -25,12 +25,12 @@
   const baseClasses = 'inline-flex items-center font-medium rounded-full';
   
   const variantClasses = {
-    default: 'bg-primary-100 text-primary-800',
-    secondary: 'bg-secondary-100 text-secondary-800',
-    success: 'bg-success-100 text-success-800',
-    warning: 'bg-warning-100 text-warning-800',
-    error: 'bg-error-100 text-error-800',
-    outline: 'border border-neutral-300 text-neutral-700 bg-transparent',
+    default: 'bg-primary-100 text-primary-800 dark:bg-primary-900 dark:text-primary-200',
+    secondary: 'bg-secondary-100 text-secondary-800 dark:bg-secondary-800 dark:text-secondary-200',
+    success: 'bg-success-100 text-success-800 dark:bg-success-900 dark:text-success-200',
+    warning: 'bg-warning-100 text-warning-800 dark:bg-warning-900 dark:text-warning-200',
+    error: 'bg-error-100 text-error-800 dark:bg-error-900 dark:text-error-200',
+    outline: 'border border-neutral-300 text-neutral-700 bg-transparent dark:border-neutral-600 dark:text-neutral-300',
   };
 
   const sizeClasses = {

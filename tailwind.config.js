@@ -1,4 +1,4 @@
-import { borderRadius, boxShadow, breakpoints, colors, darkColors, spacing, typography, zIndex } from './src/lib/design-tokens.js';
+import { borderRadius, boxShadow, breakpoints, colors, spacing, typography, zIndex } from './src/lib/design-tokens.js';
 
 /** @type {import('tailwindcss').Config} */
 export default {
@@ -14,12 +14,16 @@ export default {
         warning: colors.warning,
         error: colors.error,
         background: {
-          ...colors.background,
-          dark: darkColors.background,
+          primary: colors.background.primary,
+          secondary: colors.background.secondary,
+          tertiary: colors.background.tertiary,
         },
         text: {
-          ...colors.text,
-          dark: darkColors.text,
+          primary: colors.text.primary,
+          secondary: colors.text.secondary,
+          tertiary: colors.text.tertiary,
+          inverse: colors.text.inverse,
+          disabled: colors.text.disabled,
         },
       },
       fontFamily: typography.fontFamily,

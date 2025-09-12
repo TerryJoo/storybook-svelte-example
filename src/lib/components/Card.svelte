@@ -28,7 +28,7 @@
     ...rest
   }: Props = $props();
 
-  const baseClasses = 'bg-white border border-neutral-200 rounded-lg overflow-hidden dark:bg-neutral-800 dark:border-neutral-700';
+  const baseClasses = 'bg-white border border-neutral-200 rounded-lg overflow-hidden dark:bg-neutral-800 dark:border-neutral-700 transition-colors duration-200';
   
   const variantClasses = {
     default: 'shadow-sm',

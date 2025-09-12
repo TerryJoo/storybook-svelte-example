@@ -48,7 +48,7 @@
 
   let value = $state(initialValue);
 
-  const baseClasses = 'block w-full border border-neutral-300 rounded-md shadow-sm placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-offset-0 transition-colors dark:border-neutral-600 dark:bg-neutral-700 dark:text-white dark:placeholder-neutral-500';
+  const baseClasses = 'block w-full border border-neutral-300 rounded-md shadow-sm placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-offset-0 transition-colors dark:border-neutral-600 dark:bg-neutral-800 dark:text-white dark:placeholder-neutral-400';
   
   const sizeClasses = {
     sm: 'px-3 py-2 text-sm',

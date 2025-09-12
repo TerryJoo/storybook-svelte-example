@@ -14,18 +14,20 @@ const config: StorybookConfig = {
 		options: {}
 	},
 	viteFinal: async (config) => {
-		// Tailwind CSS 설정을 스토리북에서도 사용할 수 있도록 설정
-		if (config.css) {
-			config.css.postcss = {
-				plugins: [
-					require('tailwindcss')({
-						config: './.storybook/tailwind.config.js'
-					}),
-					require('autoprefixer')
-				]
-			};
-		}
-		return config;
+		// Tailwind CSS v4 설정
+		const { mergeConfig } = await import('vite');
+		return mergeConfig(config, {
+			css: {
+				postcss: {
+					plugins: [
+						require('@tailwindcss/postcss')({
+							config: './.storybook/tailwind.config.js'
+						}),
+						require('autoprefixer')
+					]
+				}
+			}
+		});
 	}
 };
 export default config;
