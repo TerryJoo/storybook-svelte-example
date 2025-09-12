@@ -12,6 +12,15 @@ const config: StorybookConfig = {
 	framework: {
 		name: '@storybook/sveltekit',
 		options: {}
+	},
+	viteFinal: async (config) => {
+		// Tailwind CSS 설정을 스토리북에서도 사용할 수 있도록 설정
+		if (config.css) {
+			config.css.postcss = {
+				plugins: [require('tailwindcss'), require('autoprefixer')]
+			};
+		}
+		return config;
 	}
 };
 export default config;
