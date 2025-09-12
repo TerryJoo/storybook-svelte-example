@@ -37,27 +37,27 @@
 </script>
 
 <!-- Primary Button -->
-<Story name="Primary">
+<Story name="Primary" args={{ variant: 'primary' }}>
   <Button variant="primary">Primary Button</Button>
 </Story>
 
 <!-- Secondary Button -->
-<Story name="Secondary">
+<Story name="Secondary" args={{ variant: 'secondary' }}>
   <Button variant="secondary">Secondary Button</Button>
 </Story>
 
 <!-- Outline Button -->
-<Story name="Outline">
+<Story name="Outline" args={{ variant: 'outline' }}>
   <Button variant="outline">Outline Button</Button>
 </Story>
 
 <!-- Ghost Button -->
-<Story name="Ghost">
+<Story name="Ghost" args={{ variant: 'ghost' }}>
   <Button variant="ghost">Ghost Button</Button>
 </Story>
 
 <!-- Destructive Button -->
-<Story name="Destructive">
+<Story name="Destructive" args={{ variant: 'destructive' }}>
   <Button variant="destructive">Destructive Button</Button>
 </Story>
 
@@ -92,7 +92,7 @@
 </Story>
 
 <!-- All Variants -->
-<Story name="All Variants">
+<Story name="All Variants" args={{ variant: 'primary' }}>
   <div class="space-y-4">
     <div class="flex gap-4">
       <Button variant="primary">Primary</Button>
