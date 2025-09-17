@@ -1,3 +1,57 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
+
+@theme {
+  /* 한국 뷰티/의료앱 스타일 - 신뢰감 있는 블루 계열 */
+  --color-primary-50: #f0f4ff;
+  --color-primary-100: #e0e7ff;
+  --color-primary-200: #c7d2fe;
+  --color-primary-300: #a5b4fc;
+  --color-primary-400: #818cf8;
+  --color-primary-500: #6366f1;
+  --color-primary-600: #4f46e5;
+  --color-primary-700: #4338ca;
+  --color-primary-800: #3730a3;
+  --color-primary-900: #312e81;
+  --color-primary-950: #1e1b4b;
+  
+  /* 한국 뷰티/의료앱 스타일 - 따뜻한 핑크/로즈 골드 계열 */
+  --color-secondary-50: #fdf2f8;
+  --color-secondary-100: #fce7f3;
+  --color-secondary-200: #fbcfe8;
+  --color-secondary-300: #f9a8d4;
+  --color-secondary-400: #f472b6;
+  --color-secondary-500: #ec4899;
+  --color-secondary-600: #db2777;
+  --color-secondary-700: #be185d;
+  --color-secondary-800: #9d174d;
+  --color-secondary-900: #831843;
+  --color-secondary-950: #500724;
+  
+  /* 한국 뷰티/의료앱 스타일 - 부드럽고 따뜻한 그레이 계열 */
+  --color-neutral-50: #fafaf9;
+  --color-neutral-100: #f5f5f4;
+  --color-neutral-200: #e7e5e4;
+  --color-neutral-300: #d6d3d1;
+  --color-neutral-400: #a8a29e;
+  --color-neutral-500: #78716c;
+  --color-neutral-600: #57534e;
+  --color-neutral-700: #44403c;
+  --color-neutral-800: #292524;
+  --color-neutral-900: #1c1917;
+  --color-neutral-950: #0c0a09;
+  
+  /* 한국 뷰티/의료앱 스타일 - 부드러운 코랄/로즈 계열 */
+  --color-error-50: #fef7f7;
+  --color-error-100: #feecec;
+  --color-error-200: #fdd5d5;
+  --color-error-300: #fcb3b3;
+  --color-error-400: #f98a8a;
+  --color-error-500: #f56565;
+  --color-error-600: #e53e3e;
+  --color-error-700: #c53030;
+  --color-error-800: #9c2626;
+  --color-error-900: #742a2a;
+  --color-error-950: #4a1a1a;
+}
